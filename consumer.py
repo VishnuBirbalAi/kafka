@@ -2,7 +2,7 @@ from confluent_kafka import Consumer
 
 c = Consumer({
     "bootstrap.servers": "localhost:9092",
-    "group.id": "kitchen",            # the consumer group
+    "group.id": "analytics",            # the consumer group
     "auto.offset.reset": "earliest",  # new group? start from the beginning
 })
 c.subscribe(["orders"])
